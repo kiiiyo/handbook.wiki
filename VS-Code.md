@@ -9,6 +9,12 @@ VS Codeに関する情報をこちらに記載する
 |ターミナルにフォーカス| `control` + `` ` `` |---|
 |エディタにフォーカス| `control` + `1` |---|
 
+
+## Note
+
+- [Visual Studio Codeの新規ファイル作成ショートカット（Ctrl + N）の挙動を変える](https://momoizo.hatenablog.com/entry/2017/05/18/022103)
+- [VSCodeでキーバインドを設定する。keybindings.jsonが無い時の対処法](https://qiita.com/keitean/items/04727aeb673d1822107e) 
+
 ## プラグイン
 
 - [advanced-new-file](https://marketplace.visualstudio.com/items?itemName=patbenatar.advanced-new-file)
