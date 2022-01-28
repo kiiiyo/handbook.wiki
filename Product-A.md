@@ -8,3 +8,4 @@ Product A の技術調査の内容を以下にまとめる。
 - [TCGのマッチングサイトを作りたいよ〜！｜被検体J｜note](https://note.com/jep_subject/m/m5b03e3d38b89)
 - [マッチングサイト開発　言語選定について](https://teratail.com/questions/342733)
 - [Rails API + React でマッチングアプリを試してみた | 僕はノマドを証明しようと思う。](https://nomad.office-aship.info/rails-api-react-matching/)
+- [WebGL×Three.jsの組み合わせでウェブ上で美麗に動く3DCGの部屋を再現した「My Room in 3D」 - GIGAZINE](https://gigazine.net/news/20210913-my-room-in-3d/)
