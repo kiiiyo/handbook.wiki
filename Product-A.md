@@ -7,3 +7,4 @@ Product A の技術調査の内容を以下にまとめる。
 - [文系大学生がマッチングアプリをリリースしてみた](https://scrapbox.io/hachiman-bookmarks/%E6%96%87%E7%B3%BB%E5%A4%A7%E5%AD%A6%E7%94%9F%E3%81%8C%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F_-_Qiita)
 - [TCGのマッチングサイトを作りたいよ〜！｜被検体J｜note](https://note.com/jep_subject/m/m5b03e3d38b89)
 - [マッチングサイト開発　言語選定について](https://teratail.com/questions/342733)
+- [Rails API + React でマッチングアプリを試してみた | 僕はノマドを証明しようと思う。](https://nomad.office-aship.info/rails-api-react-matching/)
