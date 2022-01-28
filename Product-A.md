@@ -9,3 +9,4 @@ Product A の技術調査の内容を以下にまとめる。
 - [マッチングサイト開発　言語選定について](https://teratail.com/questions/342733)
 - [Rails API + React でマッチングアプリを試してみた | 僕はノマドを証明しようと思う。](https://nomad.office-aship.info/rails-api-react-matching/)
 - [WebGL×Three.jsの組み合わせでウェブ上で美麗に動く3DCGの部屋を再現した「My Room in 3D」 - GIGAZINE](https://gigazine.net/news/20210913-my-room-in-3d/)
+- [Next.js × Relay でGraphQLフロントエンド環境を構築してGitHub APIにアクセスする](https://zenn.dev/snowwshiro/articles/e0386f9cb6743f)
