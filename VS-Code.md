@@ -27,7 +27,7 @@ VS Codeに関する情報をこちらに記載する
 - [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines)
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 - [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
-
+- [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log)
 
 
 
